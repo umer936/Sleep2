@@ -9,7 +9,7 @@
 
     <application
         android:allowBackup="false"
-        android:label="Sleepbot"
+        android:label="Sleep2"
         android:theme="@android:style/Theme.Material.NoActionBar">
         <activity
             android:name=".MainActivity"

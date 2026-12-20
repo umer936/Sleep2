@@ -1,6 +1,7 @@
-# Sleepbot
+# Sleep2
 
 A private, on-device Android sleep tracker inspired by the original SleepBot.
+Sleep2 is an independent project and is not affiliated with SleepBot.
 It records five-second accelerometer movement samples during a foreground sleep
 session, graphs movement and optional sound levels, stores sleep duration
 history, and saves a dated dream journal alongside that night's graphs. History

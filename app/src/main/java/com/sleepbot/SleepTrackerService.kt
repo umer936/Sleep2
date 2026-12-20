@@ -103,7 +103,7 @@ class SleepTrackerService : Service(), SensorEventListener {
         }
 
         val lock = (getSystemService(POWER_SERVICE) as PowerManager)
-            .newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, "Sleepbot:MotionTracking")
+            .newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, "Sleep2:MotionTracking")
         lock.acquire(TimeUnit.HOURS.toMillis(12))
         wakeLock = lock
         if (!sensorService.registerListener(this, accelerometer, SensorManager.SENSOR_DELAY_NORMAL)) {
@@ -252,7 +252,7 @@ class SleepTrackerService : Service(), SensorEventListener {
         }
         return if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
             Notification.Builder(this, CHANNEL_ID)
-                .setContentTitle("Sleepbot is tracking")
+                .setContentTitle("Sleep2 is tracking")
                 .setContentText(description)
                 .setSmallIcon(android.R.drawable.ic_lock_idle_alarm)
                 .setContentIntent(openApp)
@@ -261,7 +261,7 @@ class SleepTrackerService : Service(), SensorEventListener {
         } else {
             @Suppress("DEPRECATION")
             Notification.Builder(this)
-                .setContentTitle("Sleepbot is tracking")
+                .setContentTitle("Sleep2 is tracking")
                 .setContentText(description)
                 .setSmallIcon(android.R.drawable.ic_lock_idle_alarm)
                 .setContentIntent(openApp)

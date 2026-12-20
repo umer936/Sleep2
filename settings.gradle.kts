@@ -14,5 +14,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Sleepbot"
+rootProject.name = "Sleep2"
 include(":app")

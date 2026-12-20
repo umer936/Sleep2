@@ -80,12 +80,12 @@ private val Muted = Color(0xFF9BA2BA)
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        setContent { SleepbotApp() }
+        setContent { Sleep2App() }
     }
 }
 
 @Composable
-private fun SleepbotApp() {
+private fun Sleep2App() {
     val context = LocalContext.current
     val store = remember { SleepStore.get(context) }
     var sessions by remember { mutableStateOf(store.sessions()) }
@@ -142,7 +142,7 @@ private fun SleepbotApp() {
                 modifier = Modifier.fillMaxSize().padding(horizontal = 20.dp),
             ) {
                 Spacer(Modifier.height(24.dp))
-                Text("Sleepbot", fontSize = 30.sp, fontWeight = FontWeight.Bold, color = Color.White)
+                Text("Sleep2", fontSize = 30.sp, fontWeight = FontWeight.Bold, color = Color.White)
                 Text("A little more insight into your nights", color = Muted, fontSize = 14.sp)
                 Spacer(Modifier.height(20.dp))
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
